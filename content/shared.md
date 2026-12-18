@@ -70,7 +70,7 @@ The activities section remains hidden until a real entry is added.
 ### The Chinese University of Hong Kong, Shenzhen / 香港中文大学（深圳）
 
 - DDA 1000: Freshmen Induction and Academic Planning - Fall 2026
-- [MAT 1002: Calculus II](https://mingyan08.github.io/Teaching/MAT1002/) - Spring 2023, Spring 2024, Spring 2025, Spring 2026
+- [MAT 1002: Calculus II](https://mingyan08.github.io/Teaching/MAT1002.html) - Spring 2023, Spring 2024, Spring 2025, Spring 2026
 - MAT 3007: Optimization - Summer 2022, Fall 2023
 
 ### Michigan State University / 密歇根州立大学
